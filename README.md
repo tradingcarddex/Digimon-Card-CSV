@@ -1,6 +1,6 @@
 # Digimon Card CSVs: Every Set Released in CSV Format
 
-Clean, auto-updated CSV checklists for every Digimon Card Game set (**102 sets**, **9,278 cards**).
+Clean, auto-updated CSV checklists for every Digimon Card Game set (**103 sets**, **9,415 cards**).
 
 **Browse the full [Digimon Card Database](https://digimon.tradingcarddex.com/database)** with high-res card art, 3D card viewer, set statistics, and filters, completely free.
 
@@ -74,6 +74,9 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 - 🌐 [Trading Card Dex](https://tradingcarddex.com)
 - 🎴 [Digimon Card Database](https://digimon.tradingcarddex.com/database)
 - 📈 [Cardlytics (TCG Prices & History)](https://cardlytics.app)
+- 📊 [Live TCG Market Dashboard (Notion)](https://tradingcarddex.notion.site/Live-Trading-Card-Market-Dashboard-43aca9362910806ea169f8fbe1ac4956)
+- 🤗 [Hugging Face Datasets (17 Games)](https://huggingface.co/tradingcarddex)
+- 📉 [Kaggle Datasets](https://www.kaggle.com/tradingcarddex)
 - 📌 [Pinterest](https://www.pinterest.com/tradingcarddex/)
 - 𝕏 [Twitter / X](https://x.com/tradingcard_dex)
 - 📘 [Facebook](https://www.facebook.com/tradingcarddex)
@@ -87,7 +90,7 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 
 # Digimon Card CSV Index
 
-**Total: 102 sets (9,278 cards)**
+**Total: 103 sets (9,415 cards)**
 
 ## Sets
 
@@ -128,6 +131,7 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 | [Great Legend Pre-Release Cards](https://digimon.tradingcarddex.com/sets/great-legend-pre-release-cards-card-list) | 57 | [`sets/Digimon-Great-Legend-Pre-Release-Cards.csv`](sets/Digimon-Great-Legend-Pre-Release-Cards.csv) |
 | [Hackers' Slumber](https://digimon.tradingcarddex.com/sets/hackers-slumber-card-list) | 123 | [`sets/Digimon-Hackers-Slumber.csv`](sets/Digimon-Hackers-Slumber.csv) |
 | [Hackers' Slumber Release Event Cards](https://digimon.tradingcarddex.com/sets/hackers-slumber-release-event-cards-card-list) | 50 | [`sets/Digimon-Hackers-Slumber-Release-Event-Cards.csv`](sets/Digimon-Hackers-Slumber-Release-Event-Cards.csv) |
+| [Ignition of X](https://digimon.tradingcarddex.com/sets/ignition-of-x-card-list) | 137 | [`sets/Digimon-Ignition-of-X.csv`](sets/Digimon-Ignition-of-X.csv) |
 | [Infernal Ascension](https://digimon.tradingcarddex.com/sets/infernal-ascension-card-list) | 112 | [`sets/Digimon-Infernal-Ascension.csv`](sets/Digimon-Infernal-Ascension.csv) |
 | [Limited Card Pack -Another Knight-](https://digimon.tradingcarddex.com/sets/limited-card-pack-another-knight--card-list) | 10 | [`sets/Digimon-Limited-Card-Pack-Another-Knight.csv`](sets/Digimon-Limited-Card-Pack-Another-Knight.csv) |
 | [Limited Card Pack -Billion Bullet-](https://digimon.tradingcarddex.com/sets/limited-card-pack-billion-bullet--card-list) | 34 | [`sets/Digimon-Limited-Card-Pack-Billion-Bullet.csv`](sets/Digimon-Limited-Card-Pack-Billion-Bullet.csv) |
